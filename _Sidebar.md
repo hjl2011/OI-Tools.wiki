@@ -1,11 +1,6 @@
-# 开始
+## 开始
 
-### [简介](https://github.com/hjl2011/OI-Tools/wiki)
+- [简介](./)
+- [安装](./Install)
 
-### [下载](https://github.com/hjl2011/OI-Tools/wiki/Install)
-
-# 使用
-
-## [命令](https://github.com/hjl2011/OI-Tools/wiki/Commands)
-
-### 
+## [命令](./Commands)
