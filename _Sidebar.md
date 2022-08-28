@@ -6,10 +6,6 @@
 
 # 使用
 
-[命令](https://github.com/hjl2011/OI-Tools/wiki/Commands)
-  - ### exit
-  - ### goto
-  - ### help
-  - ### license
-  - ### version
-  - ### wiki
+## [命令](https://github.com/hjl2011/OI-Tools/wiki/Commands)
+
+### 
